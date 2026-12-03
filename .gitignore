@@ -1,0 +1,14 @@
+# Never commit client data, credentials or working files to this public repo
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+*.zip
+jon-screens/
+qa/
+dns-backup*
+__pycache__/
+build_v1_backup.py
+*.log
