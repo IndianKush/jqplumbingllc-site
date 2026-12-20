@@ -93,8 +93,7 @@ def board_notice(cls):
     return (f'<div class="{cls}"><strong>JQ Plumbing LLC</strong>'
             f'<span>Licensed &amp; Insured | RMP #47009</span>'
             f'<span>Regulated by the Texas State Board of Plumbing Examiners</span>'
-            f'<span>7915 Cameron Road, Austin, TX 78754</span>'
-            f'<span>Phone: <a href="tel:+15129365200" data-no-track>(512) 936-5200</a></span>'
+            f'<span>Licensed and regulated by the Texas State Board of Plumbing Examiners. RMP License #47009</span>'
             f'<span>Website: <a href="{B["board_url"]}" target="_blank" rel="noopener noreferrer">https://tsbpe.texas.gov</a></span></div>')
 
 def header(active):
